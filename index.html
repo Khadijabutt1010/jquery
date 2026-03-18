@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My To-Do List</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<div class="container">
+    <h2>My To-Do List</h2>
+    <div class="input-group">
+        <input type="text" id="task-input" placeholder="Add new task...">
+        <button id="add-btn">+</button>
+    </div>
+    <div id="task-list">
+        <div class="task-item">
+            <div>
+                <input type="checkbox">
+                <span>Learn jQuery selectors</span>
+            </div>
+            <span class="delete">x</span>
+        </div>
+        <div class="task-item">
+            <div>
+                <input type="checkbox" checked>
+                <span>Setup project environment</span>
+            </div>
+            <span class="delete">x</span>
+        </div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
